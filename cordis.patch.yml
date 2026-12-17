@@ -1,0 +1,5 @@
+- insert:
+    - id: lone-surrogate-guard
+      name: dsh-lone-surrogate-guard
+      config:
+        enabled: true

@@ -1,0 +1,11 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M18 4.2C21.1 5.8 24.1 6.6 27 7.1C27.45 7.18 27.7 7.5 27.7 7.98V17.1C27.7 23.5 23.6 28.5 18 31.2C12.4 28.5 8.3 23.5 8.3 17.1V7.98C8.3 7.5 8.55 7.18 9 7.1C11.9 6.6 14.9 5.8 18 4.2Z" fill="url(#lsg-shield)"/>
+  <path d="M18 10.1V19.2" stroke="#44290B" stroke-width="2.7" stroke-linecap="round"/>
+  <circle cx="18" cy="23.7" r="1.65" fill="#44290B"/>
+  <defs>
+    <linearGradient id="lsg-shield" x1="18" y1="4.2" x2="18" y2="31.2" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD166"/>
+      <stop offset="1" stop-color="#E99632"/>
+    </linearGradient>
+  </defs>
+</svg>

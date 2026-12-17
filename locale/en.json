@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Lone surrogate guard",
+    "description": "Stops the operation that decodes a .btf or other binary file as UTF-16LE and prints it: unpaired surrogates make every later request fail with 400 INVALID_REQUEST. Denied deterministically during review, before anything runs; any unpaired surrogate in a tool result is also replaced with U+FFFD before saving. Safe forms (toWellFormed(), decode(..., 'replace'), _btf_scan.py) pass. Disable with enabled: false."
+  }
+}

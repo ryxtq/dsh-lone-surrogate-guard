@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "孤代理项防护",
+    "description": "阻止「把 .btf 等二进制文件按 UTF-16LE 整段解码并打印」——未配对代理项会让会话之后每次请求都 400 INVALID_REQUEST。审查阶段确定性拒绝且不执行；工具结果落库前还会把任何未配对代理项替换为 U+FFFD 兜底。安全写法 toWellFormed()、decode(..., 'replace')、_btf_scan.py 放行。可在配置里设 enabled: false 关闭。"
+  }
+}

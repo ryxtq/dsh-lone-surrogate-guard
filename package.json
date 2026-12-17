@@ -1,0 +1,50 @@
+{
+  "name": "dsh-lone-surrogate-guard",
+  "version": "0.1.0",
+  "description": "Deny tool calls that would decode binary files as UTF-16LE and emit lone UTF-16 surrogates, and sanitize lone surrogates in tool results before they poison the session.",
+  "type": "module",
+  "license": "MIT",
+  "author": "ryxtq",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ryxtq/dsh-lone-surrogate-guard.git"
+  },
+  "homepage": "https://github.com/ryxtq/dsh-lone-surrogate-guard#readme",
+  "bugs": {
+    "url": "https://github.com/ryxtq/dsh-lone-surrogate-guard/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "utf-16",
+    "surrogate",
+    "guard"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2",
+    "node": ">=20"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "assets",
+    "README.md",
+    "README.zh.md",
+    "LICENSE",
+    "test"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
